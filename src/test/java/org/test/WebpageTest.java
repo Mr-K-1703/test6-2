@@ -13,7 +13,7 @@ public class WebpageTest {
         driver = new ChromeDriver();
         driver.manage().window().maximize();
         Thread.sleep(2000);
-        driver.get("https://thejan.github.io/Gradle_Demo/");
+        driver.get(" https://mr-k-1703.github.io/test6-2/");
     }
     @Test
     public void titleValidationTest() {
